@@ -1,0 +1,7 @@
+{
+	"required": true,
+	"package": "dev.ultraparry.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [ "CameraMixin", "DeathScreenMixin", "GuiMixin" ],
+	"injectors": { "defaultRequire": 1 }
+}

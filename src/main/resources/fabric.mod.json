@@ -1,0 +1,25 @@
+{
+	"schemaVersion": 1,
+	"id": "ultraparry",
+	"version": "${version}",
+	"name": "Ultra Parry Respawn",
+	"description": "Pressing Respawn on the death screen parries death, ULTRAKILL style.",
+	"authors": ["you"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"modmenu": [ "dev.ultraparry.compat.ModMenuIntegration" ]
+	},
+	"mixins": [
+		{ "config": "ultraparry.client.mixins.json", "environment": "client" }
+	],
+	"suggests": {
+		"modmenu": "*",
+		"cloth-config": "*"
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25"
+	}
+}

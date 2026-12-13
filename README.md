@@ -10,6 +10,16 @@
 
 Fabric API моду не нужен. Работает только на клиенте.
 
+## Сборка из исходников
+
+Нужен JDK 25.
+
+```bash
+./gradlew build
+```
+
+Готовый мод появится в `build/libs/`. Исходники лежат в `src/client/java/dev/ultraparry/`, звуки, кадры и шрифт — в `src/main/resources/assets/ultraparry/`.
+
 ## Благодарности
 
 - **ULTRAKILL** - игра **Hakita** (Arsi Patala), издатель **New Blood Interactive**. Все звуки, анимация фидбэкера, череп и текст экрана смерти принадлежат им. Без ULTRAKILL этого мода бы не было - купите игру, она того стоит.

@@ -1,0 +1,8 @@
+{
+	"feedbacker":      { "sounds": [ { "name": "ultraparry:feedbacker", "stream": false } ] },
+	"parry":           { "sounds": [ { "name": "ultraparry:parry", "stream": false } ] },
+	"explosion":       { "sounds": [ { "name": "ultraparry:explosion", "stream": false } ] },
+	"death_diag":      { "sounds": [ { "name": "ultraparry:death_diag", "stream": true } ] },
+	"death_shutdown":  { "sounds": [ { "name": "ultraparry:death_shutdown", "stream": false } ] },
+	"death_loop":      { "sounds": [ { "name": "ultraparry:death_loop", "stream": false } ] }
+}
